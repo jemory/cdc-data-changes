@@ -114,7 +114,7 @@ id,name
 4day-mt2f,"Mapping Injury, Overdose, and Violence - Census Tract"
 4ems-va7k,Total Inward Leakage (TIL) for Respiratory Protective Devices
 4ewf-ciy6,"NNDSS - TABLE 1C. Arboviral diseases, St. Louis encephalitis virus to Western equine encephalitis virus"
-4g6p-3ed6,"Weekly Differences in Cumulative Influenza Vaccination Coverage by Selected Demographics and by Season 2025–26 and 2025–26 Compared with 2024–25 Among Adults 18 Years, Overall, by Selected Demographics"
+4g6p-3ed6,Weekly Differences in Cumulative Influenza Vaccination Coverage by Selected Demographics and by Season Among Adults 18 Years and Older
 4j6x-nm2a,Projectile Fluid Penetration and Flammability of Respirators and other Head/Facial Personal Protective Equipment (FPFPPE)
 4jje-6vv6,"NNDSS - TABLE 1W. Meningococcal disease, All serogroups to Meningococcal disease, Serogroup B"
 4khb-4xch,Environmental Antecedents of Foodborne Illness Outbreaks
@@ -438,7 +438,7 @@ akmt-4qtj,CDC PRAMStat Data for 2006
 akn2-qxic,Weekly United States COVID-19 Hospitalization Metrics by County – ARCHIVED
 akvg-8vrb,CDC Wastewater Data for Measles
 am73-spnp,Elk Creek Seismic Waveforms 2011 (Part 8 of 19)
-amjr-ph5r,"Weekly Differences in Cumulative Influenza Vaccination Coverage by Selected Demographics and by Season, 2025– 26 and 2025–26 Compared with 2024–25, Children 6 Months–17 Years, United States"
+amjr-ph5r,"Weekly Differences in Cumulative Influenza Vaccination Coverage by Selected Demographics and by Season, Children 6 Months–17 Years, United States"
 an65-3p9b,"Motor Vehicle Occupant Death Rate, by Age and Sex, 2012 & 2014, HHS Region 1 - Boston"
 ap9g-4wiq,"NNDSS - TABLE 1HH. Streptococcal toxic shock syndrome to Syphilis, Primary and Secondary"
 ar8q-3jhn,2022–2023 Nationwide Blood Donor Seroprevalence Survey Combined Infection- and Vaccination-Induced Seroprevalence Estimates
@@ -812,7 +812,7 @@ itia-u6fu,CDC STATE System E-Cigarette Legislation - Smokefree Campus
 iu3b-5ngj,"NNDSS - TABLE 1DD. Rubella to Rubella, congenital syndrome"
 iudi-d4pc,Multi-Walled Carbon Nanotubes Induce Arachidonate 5-Lipoxygenase Expression and Enhance the Polarization and Function of M1 Macrophages in vitro
 iuq5-y9ct,Behavioral Risk Factor Surveillance System (BRFSS) Historical Questions
-ivdz-qhnr,"Monthly Cumulative Number and Percent of Persons Children 6 Months–17 Years and Adults 18 Years and Older Who Received 1+ Influenza Vaccination Doses, by Season, Age Group, and Jurisdiction, United States"
+ivdz-qhnr,"Monthly Cumulative Number and Percent of Children 6 Months–17 Years and Adults 18 Years and Older Who Received 1+ Influenza Vaccination Doses, by Season, Age Group, and Jurisdiction, United States"
 iwxc-qftf,National Immunization Survey Adult COVID Module (NIS-ACM): Vaccination Status and Intent by Demographics
 ix4g-rt8v,2023 Final Assisted Reproductive Technology (ART) Services and Profiles
 iyx3-z4r8,Outbreak Data - Restaurant Grading
@@ -1101,7 +1101,7 @@ qktg-6dmb,National Health and Aging Trends Study (NHATS) – Vision and Eye Heal
 qnzd-25i4,"PLACES: Local Data for Better Health, ZCTA Data, 2025 release"
 qpq4-k3td,"NNDSS - TABLE 1L. Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection to Giardiasis"
 qqyr-vbva,Elk Creek Seismic Waveforms 2011 (Part 9 of 19)
-qr63-vqq5,"Weekly Cumulative Influenza Vaccination Coverage and Comparison Between 2025–26 and Previous Seasons± by Jurisdiction, Children 6 Months–17 Years, United States"
+qr63-vqq5,"Weekly Cumulative Influenza Vaccination Coverage Map*,†,‡ and Comparison Between 2026–27 and Previous Season± by Jurisdiction, Children 6 Months–17 Years, United States"
 qs7e-6i2a,Glove Performance Dermal Absorption of Fentanyl
 qsk4-8yy5,NNDSS - TABLE 1JJ. Tularemia to  Vancomycin-intermediate Staphylococcus aureus
 qtbi-xd4i,"Lyme disease public use aggregated data with geography, 2008-2021"
@@ -1136,7 +1136,7 @@ rch2-p4nb,NCHS Research and Development Survey (RANDS) Round 2 Restricted File
 rdfw-s4u4,Characterization of a multi-stage focusing nozzle for collection of spot samples for aerosol chemical analysis
 rdjz-vn2n,"DQS Drug overdose death rates, by drug type, sex, age, race, and Hispanic origin: United States"
 rdmq-nq56,"NSSP Emergency Department Visit Trajectories by State and Sub State Regions- COVID-19, Flu, RSV, Combined  "
-rdng-ki53,"Weekly Cumulative Influenza Vaccination Coverage Map and Comparison Between 2025–26 and 2024–25 by Jurisdiction, Adults 18 Years and Older"
+rdng-ki53,"Weekly Cumulative Influenza Vaccination Coverage Map and Comparison Between 2026–27 and Previous Season by Jurisdiction, Adults 18 Years and Older"
 re9g-kq7w,In vivo and in vitro toxicity of a stainless-steel aerosol generated during thermal spray coating
 rezz-ypcg,"NNDSS - Table 1D. Arboviral diseases, Western equine encephalitis virus disease to Babesiosis"
 rg4j-6mcc,"NNDSS - Table II. Hepatitis (viral, acute)"
@@ -1206,7 +1206,7 @@ su9n-dw6z,Table of States with Laws Requiring Licenses For Over-the-counter Sale
 sumd-iwm8,Preliminary U.S. RSV Burden Estimates
 sv3x-rgz2,NCHS Survey Data Linked to Centers for Medicare & Medicaid Services (CMS) MAX Data
 svam-8dhg,DASH - Youth Risk Behavior Surveillance System (YRBSS): High School - Excluding Sexual Identity
-sw5n-wg2p,"Weekly Influenza Vaccination Coverage and Intent for Vaccination, Overall, by Selected Demographics and Jurisdiction, Among Adults 18 Years and Older"
+sw5n-wg2p,"Weekly Influenza Vaccination Coverage and Intent for Vaccination, Overall, by Flu Season, Selected Demographics and Jurisdiction, Among Adults 18 Years and Older"
 swc5-untb,"PLACES: Local Data for Better Health, County Data, 2025 release"
 swv3-ghj7,"NNDSS - Table II. Hepatitis (viral, acute) C"
 sxbq-3sid,National Weekly Pfizer Allocations
@@ -1323,7 +1323,7 @@ vjzj-u7u8,NSSP Emergency Department Respiratory Daily
 vkwg-yswv,Behavioral Risk Factors – Vision and Eye Health Surveillance
 vm4m-idi8,CDC Best Practices for Comprehensive Tobacco Control Programs - 2014
 vmgc-uspy,"NNDSS - TABLE 1W. Meningococcal disease, All serogroups to Meningococcal disease, Serogroup B"
-vncy-2ds7,"Weekly Cumulative Influenza Vaccination Coverage by Flu Season, Selected Demographics, and Race and Ethnicity Among Children 6 Months-17 Years, United States"
+vncy-2ds7,"Weekly Cumulative Influenza Vaccination and Intent for Vaccination, Overall, by Selected Demographics, and Jurisdiction, Children 6 Months-17 Years, United States"
 vp9c-m6nq,"Selected Trend Table from Health, United States, 2011. Leading causes of death and numbers of deaths, by sex, race, and Hispanic origin: United States, 1980 and 2009"
 vpk8-vfhm,"Daily Census Tract-Level PM2.5 Concentrations, 2021- 2022"
 vq7a-fvin,"NNDSS - TABLE 1LL. Vibriosis, Confirmed to Vibriosis, Probable"
